@@ -1,5 +1,10 @@
 # Linkedin Skill Profile Story Brief Skill for Grok
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 A LinkedIn skill profile story brief skill for Grok that turns real skills and projects into an honest LinkedIn profile story and post angles.
 
 This LinkedIn skill profile story brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable LinkedIn skill profile story brief workflow instead of improvising each time.
